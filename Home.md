@@ -1,0 +1,3 @@
+#Welcome to the SquadIT wiki!
+
+Here we're gonna collect some documentation...

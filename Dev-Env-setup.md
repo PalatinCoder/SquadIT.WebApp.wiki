@@ -4,7 +4,7 @@
 Bei der Installation können PEAR, Tomcat, Mercury, Filezilla abgewählt werden
 ## xdebug enable
 1. Die richtige Version der xdebug DLL finden: https://xdebug.org/wizard.php
-2. Entsprechend der Anweisungen die DLL installieren
+2. Entsprechend den Anweisungen die DLL installieren
 3. In der php.ini die Extension laden
 ```
 [XDebug]

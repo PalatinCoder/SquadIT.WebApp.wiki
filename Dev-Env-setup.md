@@ -37,14 +37,10 @@ Github Desktop
 
 Installation wie in der Doku angegeben http://flowframework.readthedocs.io/en/stable/Quickstart/index.html
 
-Als Ordner am Besten `x:\xampp\htdocs\flow` nehmen. Dann in der Configuation/Settings.yaml.example das .example hinten wegnehmen und folgendes anpassen:
+**Achtung!** in der Configuration/Settings.yaml muss der Pfad zur PHP Binary angegeben werden:
 ```yaml
+TYPO3:
+  Flow:
     core:
       phpBinaryPathAndFilename: "x:/pfad/zur/php.exe"
-    persistence:
-      backendOptions:
-        user: 'root'
-        dbname: 'db'
 ```
-
-Danach auf die Kommandozeile wechseln (als Admin unter Windows): `flow doctrine:migrate` um die Datenbank mit Leben zu befüllen

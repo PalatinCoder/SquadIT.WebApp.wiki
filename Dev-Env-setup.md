@@ -10,6 +10,8 @@ Bei der Installation können PEAR, Tomcat, Mercury, Filezilla abgewählt werden
 [XDebug]
 zend_extension = "c:/pfad/zur/xdebug.dll"
 ```
+
+Achtung! Unter Windows das Xampp Control Panel als Administrator ausführen, dann laufen auch die Subprozesse als Admin. Spart einiges an grauen Haaren :)
 # 2. Dependency Management
 
 [Composer](https://getcomposer.org) -> Windows Installer
@@ -31,3 +33,10 @@ Github Desktop
 
 # 5. Flow Framework
 
+Installation wie in der Doku angegeben http://flowframework.readthedocs.io/en/stable/Quickstart/index.html
+
+Als Ordner am Besten `x:\xampp\htdocs\flow` nehmen. Dann in der Configuation/Settings.yaml.example das .example hinten wegnehmen und folgendes anpassen:
+```yaml
+    core:
+      phpBinaryPathAndFilename: "x:/pfad/zur/php.exe"
+```

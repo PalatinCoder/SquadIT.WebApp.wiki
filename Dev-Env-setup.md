@@ -2,7 +2,7 @@
 
 [xampp](https://www.apachefriends.org/download.html) - die Version mit PHP7!
 
-Bei der Installation können PEAR, Tomcat, Mercury, Filezilla abgewählt werden
+Bei der Installation können PEAR, Tomcat, Mercury, Filezilla abgewählt werden (phpMyAdmin eigentlich auch)
 
 **Achtung!** Unter Windows das Xampp Control Panel als Administrator ausführen, dann laufen auch die Subprozesse als Admin. Spart einiges an grauen Haaren :)
 

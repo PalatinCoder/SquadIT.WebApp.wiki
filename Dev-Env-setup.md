@@ -41,4 +41,10 @@ Als Ordner am Besten `x:\xampp\htdocs\flow` nehmen. Dann in der Configuation/Set
 ```yaml
     core:
       phpBinaryPathAndFilename: "x:/pfad/zur/php.exe"
+    persistence:
+      backendOptions:
+        user: 'root'
+        dbname: 'db'
 ```
+
+Danach auf die Kommandozeile wechseln (als Admin unter Windows): `flow doctrine:migrate` um die Datenbank mit Leben zu befüllen

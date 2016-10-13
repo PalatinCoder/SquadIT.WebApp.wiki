@@ -1,34 +1,42 @@
-# 1. Server
+# 1. PHP
 
-[xampp](https://www.apachefriends.org/download.html) - die Version mit PHP7!
+http://php.net/ PHP 7 installieren
 
-Bei der Installation können PEAR, Tomcat, Mercury, Filezilla abgewählt werden (phpMyAdmin eigentlich auch)
+PHP Ordner in PATH hinzufügen!
 
-**Achtung!** Unter Windows das Xampp Control Panel als Administrator ausführen, dann laufen auch die Subprozesse als Admin. Spart einiges an grauen Haaren :)
+## php.ini (die Development Version verwenden)
++ extensions aktivieren
+  * php_gd2
+  * php_mbstring
+  * php_openssl
+  * php_pdo_sqlite
+  * php_sockets
+  * php_sqlite3
 
 ## xdebug enable
 1. Die richtige Version der xdebug DLL finden: https://xdebug.org/wizard.php
 2. Entsprechend den Anweisungen die DLL installieren
-3. In der php.ini die Extension laden
-```
-[XDebug]
-zend_extension = "c:/pfad/zur/xdebug.dll"
-```
 
 # 2. Dependency Management
 
-[Composer](https://getcomposer.org) -> Windows Installer
+[Composer](https://getcomposer.org) -> Windows Installer oder mit php und Wrapper (composer.bat)
 
 # 3. Texteditor
 
 [Atom](https://atom.io/)
 
-Packages:
+## Packages:
 
 + editorconfig
 + linter-php
 
-Achtung: Paket *autoflow* deaktivieren - kann zu komischen Problemen mit dem *@* führen :D
+## Keymap anpassen:
+```cson
+'.platform-win32 .editor':
+  'ctrl-alt-[': 'unset!'
+  'ctrl-alt-=': 'unset!'
+  'ctrl-alt-q': 'unset!'
+```
 
 # 4. Version Control
 
@@ -36,12 +44,16 @@ Github Desktop
 
 # 5. Flow Framework
 
-Installation wie in der Doku angegeben http://flowframework.readthedocs.io/en/stable/Quickstart/index.html
-
-**Achtung!** in der Configuration/Settings.yaml muss der Pfad zur PHP Binary angegeben werden:
++ `composer create-project neos/flow-base-distribution SquadIT-Development`
++ Settings.yaml anpassen
 ```yaml
 TYPO3:
   Flow:
+    persistence:
+      backendOptions:
+        driver: 'pdo_sqlite'
+        name: './flow.sqlite'
+        path: './flow.sqlite'
     core:
-      phpBinaryPathAndFilename: "x:/pfad/zur/php.exe"
+      phpBinaryPathAndFilename: 'php'
 ```

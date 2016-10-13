@@ -1,4 +1,4 @@
-# 1. PHP
+# PHP
 
 http://php.net/ PHP 7 installieren
 
@@ -17,11 +17,11 @@ PHP Ordner in PATH hinzufügen!
 1. Die richtige Version der xdebug DLL finden: https://xdebug.org/wizard.php
 2. Entsprechend den Anweisungen die DLL installieren
 
-# 2. Dependency Management
+# Dependency Management
 
 [Composer](https://getcomposer.org) -> Windows Installer oder mit php und Wrapper (composer.bat)
 
-# 3. Texteditor
+# Texteditor
 
 [Atom](https://atom.io/)
 
@@ -48,11 +48,7 @@ xdebug.remote_autostart=true
   'ctrl-alt-q': 'unset!'
 ```
 
-# 4. Version Control
-
-Github Desktop
-
-# 5. Flow Framework
+# Flow Framework
 
 + `composer create-project neos/flow-base-distribution SquadIT-Development`
 + Settings.yaml anpassen
@@ -68,3 +64,7 @@ TYPO3:
       phpBinaryPathAndFilename: 'php'
 ```
 Ab hier dann dem [Flow Quickstart Guide](http://flowframework.readthedocs.io/en/stable/Quickstart/index.html#testing-the-installation) folgen
+
+# Repo in *SquadIT/WebApp* klonen
+
+fertig :)

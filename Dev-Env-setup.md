@@ -65,6 +65,8 @@ TYPO3:
 ```
 Ab hier dann dem [Flow Quickstart Guide](http://flowframework.readthedocs.io/en/stable/Quickstart/index.html#testing-the-installation) folgen
 
+*Achtung:* Lokalen Server starten mit cmd: `flow server:run`
+
 # Repo in *SquadIT/WebApp* klonen
 
 fertig :)

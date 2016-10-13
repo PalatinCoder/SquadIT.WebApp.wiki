@@ -6,5 +6,6 @@ The posts are written in markdown. Furhter, they must contain the following "fro
 ---
 title: "The Heading of the post"
 author: Name
+excerpt: "Excerpt of the post. not too long :)"
 ---
 ```

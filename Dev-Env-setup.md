@@ -29,6 +29,16 @@ PHP Ordner in PATH hinzufügen!
 
 + editorconfig
 + linter-php
++ php-debug -> php.ini:
+```
+xdebug.remote_enable=1
+xdebug.remote_host=127.0.0.1
+xdebug.remote_connect_back=1    # Not safe for production servers
+xdebug.remote_port=9000
+xdebug.remote_handler=dbgp
+xdebug.remote_mode=req
+xdebug.remote_autostart=true
+```
 
 ## Keymap anpassen:
 ```cson

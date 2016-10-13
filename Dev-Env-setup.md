@@ -57,3 +57,4 @@ TYPO3:
     core:
       phpBinaryPathAndFilename: 'php'
 ```
+Ab hier dann dem [Flow Quickstart Guide](http://flowframework.readthedocs.io/en/stable/Quickstart/index.html#testing-the-installation) folgen

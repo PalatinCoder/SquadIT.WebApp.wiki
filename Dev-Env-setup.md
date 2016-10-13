@@ -2,6 +2,9 @@
 
 [xampp](https://www.apachefriends.org/download.html) - die Version mit PHP7
 Bei der Installation können PEAR, Tomcat, Mercury, Filezilla abgewählt werden
+
+**Achtung!** Unter Windows das Xampp Control Panel als Administrator ausführen, dann laufen auch die Subprozesse als Admin. Spart einiges an grauen Haaren :)
+
 ## xdebug enable
 1. Die richtige Version der xdebug DLL finden: https://xdebug.org/wizard.php
 2. Entsprechend den Anweisungen die DLL installieren
@@ -11,7 +14,6 @@ Bei der Installation können PEAR, Tomcat, Mercury, Filezilla abgewählt werden
 zend_extension = "c:/pfad/zur/xdebug.dll"
 ```
 
-Achtung! Unter Windows das Xampp Control Panel als Administrator ausführen, dann laufen auch die Subprozesse als Admin. Spart einiges an grauen Haaren :)
 # 2. Dependency Management
 
 [Composer](https://getcomposer.org) -> Windows Installer

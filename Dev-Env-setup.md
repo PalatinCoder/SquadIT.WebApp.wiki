@@ -38,8 +38,9 @@ xdebug.remote_connect_back=1    # Not safe for production servers
 xdebug.remote_port=9001
 xdebug.remote_handler=dbgp
 xdebug.remote_mode=req
-xdebug.remote_autostart=true
+;xdebug.remote_autostart=true
 ```
++ php-cs-fixer
 
 ## Keymap anpassen:
 ```cson

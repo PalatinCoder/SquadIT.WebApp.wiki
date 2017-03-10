@@ -1,6 +1,6 @@
 # Flow Framework
 
-* <http://flowframework.readthedocs.org/en/4.0.1/index.html> - Flow Documentation
+* <http://flowframework.readthedocs.org/en/4.0/index.html> - Flow Documentation
 * <http://neos.github.io/flow/4.0/index.html> - Flow API Reference
 
 # SquadIT itself

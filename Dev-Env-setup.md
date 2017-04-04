@@ -4,7 +4,7 @@ http://php.net/ PHP 7 installieren
 
 PHP Ordner in PATH hinzufügen!
 
-## php.ini (die Development Version verwenden)
+## php.ini (die Development Version kopieren)
 + extensions aktivieren
   * php_gd2
   * php_mbstring
@@ -12,6 +12,8 @@ PHP Ordner in PATH hinzufügen!
   * php_pdo_sqlite
   * php_sockets
   * php_sqlite3
+
++ `extension_dir = "ext"` setzen
 
 ## xdebug enable
 1. Die richtige Version der xdebug DLL finden: https://xdebug.org/wizard.php

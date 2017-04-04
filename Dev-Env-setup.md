@@ -69,6 +69,8 @@ Ab hier dann dem [Flow Quickstart Guide](http://flowframework.readthedocs.io/en/
 
 *Achtung:* Lokalen Server starten mit cmd: `flow server:run`
 
-# Repo in *SquadIT/WebApp* klonen
+# Repo klonen in
+
+```.../SquadIT-Development/Packages/Application/SquadIT.WebApp```
 
 fertig :)

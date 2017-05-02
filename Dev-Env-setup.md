@@ -67,6 +67,15 @@ TYPO3:
     core:
       phpBinaryPathAndFilename: 'php'
 ```
++ composer.json anpassen - require sollte folgendes beinhalten:
+```
+"require": {
+        "neos/flow": "~4.0.0",
+	"neos/twitter-bootstrap": "~3.0.0",
+        "neos/imagine": "~3.0.0"
+    }
+```
+
 Danach noch das Datenbankschema erstellen mit: `flow doctrine:create`
 
 Ab hier dann dem [Flow Quickstart Guide](http://flowframework.readthedocs.io/en/stable/Quickstart/index.html#testing-the-installation) folgen

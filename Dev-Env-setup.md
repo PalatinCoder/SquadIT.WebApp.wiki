@@ -67,6 +67,8 @@ TYPO3:
     core:
       phpBinaryPathAndFilename: 'php'
 ```
+Danach noch das Datenbankschema erstellen mit: `flow doctrine:create`
+
 Ab hier dann dem [Flow Quickstart Guide](http://flowframework.readthedocs.io/en/stable/Quickstart/index.html#testing-the-installation) folgen
 
 *Achtung:* Lokalen Server starten mit cmd: `flow server:run`
